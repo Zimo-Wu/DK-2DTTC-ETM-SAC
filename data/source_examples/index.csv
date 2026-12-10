@@ -1,0 +1,4 @@
+Paper_Panel,Scenario_ID,HDV_Track_ID,Cyclist_Track_ID,Source_Pair_Rows,Processed_Pair_Rows,Source_Pair_CSV,Context_Map,Processed_CSV
+6(a),4e3528ff-98c9-4ac0-8dd8-aa6abc52a4da,87497,88533,220,110,4e3528ff-98c9-4ac0-8dd8-aa6abc52a4da.csv,4e3528ff-98c9-4ac0-8dd8-aa6abc52a4da.png,../observed/MarkedFull_FeatureReady_4e3528ff-98c9-4ac0-8dd8-aa6abc52a4da.csv
+6(b),ddf37df4-9c0f-4e09-93a5-b18d605bdb7d,77065,77103,132,33,ddf37df4-9c0f-4e09-93a5-b18d605bdb7d.csv,ddf37df4-9c0f-4e09-93a5-b18d605bdb7d.png,../observed/MarkedFull_FeatureReady_ddf37df4-9c0f-4e09-93a5-b18d605bdb7d.csv
+6(c),a996dfb4-ecdb-4750-95b8-94f59883ed50,20479,20586,198,84,a996dfb4-ecdb-4750-95b8-94f59883ed50.csv,a996dfb4-ecdb-4750-95b8-94f59883ed50.png,../observed/MarkedFull_FeatureReady_a996dfb4-ecdb-4750-95b8-94f59883ed50.csv

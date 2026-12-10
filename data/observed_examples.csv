@@ -1,0 +1,4 @@
+Example_ID,Source_UUID,File,Row_Count,First_Frame,Last_Frame,Marked_Rows,SHA256
+observed_01,4e3528ff-98c9-4ac0-8dd8-aa6abc52a4da,observed/MarkedFull_FeatureReady_4e3528ff-98c9-4ac0-8dd8-aa6abc52a4da.csv,110,0,109,6,c0a54a9cc9ef37ec25e973230ed769766638383bdbe6329820f487ce7efc656d
+observed_02,a996dfb4-ecdb-4750-95b8-94f59883ed50,observed/MarkedFull_FeatureReady_a996dfb4-ecdb-4750-95b8-94f59883ed50.csv,84,23,106,6,7c84613bb3ea9bffefb7c02cb4b1340d48aff5ed6589a5a1d048e01cd7a2c7af
+observed_03,ddf37df4-9c0f-4e09-93a5-b18d605bdb7d,observed/MarkedFull_FeatureReady_ddf37df4-9c0f-4e09-93a5-b18d605bdb7d.csv,33,73,105,4,f3f2800e60c1c07315dedf7cae847288741f06f1766f23b7f2820b205cc1d85d

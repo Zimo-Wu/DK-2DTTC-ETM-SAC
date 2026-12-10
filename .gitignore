@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+runs/
+data/raw_pairs/
+data/clean/
+data/pairwise/
+data/training/
+Thumbs.db
+.DS_Store
+
